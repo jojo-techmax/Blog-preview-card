@@ -1,0 +1,99 @@
+@import url("https://fonts.googleapis.com/css2?family=Figtree:ital,wght@0,300..900;1,300..900&display=swap");
+* {
+  padding: 0px;
+  margin: 0px;
+  box-sizing: border-box;
+}
+
+body {
+  background-color: hsl(47, 88%, 63%);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-family: "Orbitron", sans-serif;
+}
+
+.main {
+  border: 1px solid black;
+  width: 370px;
+  /* height: 500px; */
+  border-radius: 12px;
+  background-color: white;
+  box-shadow: 5px 5px 0px 0px;
+  padding: 20px;
+  transition: transform 0.1s ease-in;
+
+  /* margin-top: 10%;
+  margin-left: 35%; */
+  /* margin: auto; */
+  /* ;
+  height: 500px;
+  width: 400px;
+  border: 1px solid black;
+  border-radius: 12px; */
+}
+.main:hover {
+  box-shadow: hsl(0, 0%, 7% 10px 10px 0px 0px);
+  transform: scale(1.02);
+  background: palegoldenrod;
+}
+
+.main img {
+  /* background-size: contain; */
+  height: 30%;
+  width: 100%;
+}
+
+.btn {
+  color: black;
+  background-color: hsl(47, 88%, 63%);
+  padding: 2px 2px 2px 2px;
+  font-weight: bold;
+  border-radius: 5px;
+  border-color: hsl(47, 88%, 63%);
+  margin-top: 30px;
+  margin-bottom: 10px;
+}
+
+.text {
+  font-family: Verdana, Geneva, Tahoma, sans-serif;
+  margin-top: 30px;
+  margin-bottom: 20px;
+}
+
+.avatar {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+}
+
+.avatar img {
+  height: 40px;
+  width: 40px;
+  background-size: contain;
+}
+
+.avatar p {
+  font-size: 0.8rem;
+  font-weight: bold;
+  margin-top: 30px;
+  margin-bottom: 20px;
+}
+
+.font {
+  font-size: 20px;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.spacing {
+  margin-top: 5px;
+  margin-bottom: 10px;
+  font-family: Arial, "Helvetica Neue", Helvetica, sans-serif;
+}
+
+.margin {
+  margin-top: 10px;
+  margin-bottom: 5px;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  opacity: 50%;
+}
